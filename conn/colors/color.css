@@ -1,0 +1,10 @@
+#red{color: red;}
+#blue{color: blue;}
+#yellow{color: yellow;}
+.color-title{
+    font-weight: 500;
+}
+img{
+    height: 150px;
+    width: 150px;
+}

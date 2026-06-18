@@ -1,0 +1,35 @@
+html{background-color: hsl(0, 0%, 50%);}
+.green-text{
+    color: chartreuse;
+}
+#main{color: rgb(226, 43, 104);}
+h1[draggable]{color: rgb(18, 70, 40);}
+h2{  color:rgb(8, 46, 43);
+font-family: 'Times New Roman', Times, serif;
+font-size: 20px;  }
+h3{
+    color:rgb(8, 46, 43);
+}
+.note{
+  font-size: 20px;  
+}
+#id-selector-demo{color: aqua;}
+li[value="6"]{
+    color: rgb(104, 7, 196);
+}
+h4{
+    text-align: center;
+}
+h5{
+    color:coral;
+    font-weight: bold;
+    font-size: 20px; 
+    font-family: sans-serif;
+}
+h1{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+}
+div {
+     
+    }
